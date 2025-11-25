@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <title>Simulador de Carrito de Compras</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>Simulador de Carrito de Compras</h1>
+    <p>Ejemplo de integración de JavaScript + DOM + Eventos + LocalStorage</p>
+  </header>
+
+  <main>
+    <!-- FILTRO DE PRODUCTOS -->
+    <section class="panel">
+      <h2>Buscar productos</h2>
+      <input
+        type="text"
+        id="buscador"
+        placeholder="Buscar por nombre..."
+      />
+    </section>
+
+    <!-- LISTADO DE PRODUCTOS -->
+    <section class="panel">
+      <h2>Productos disponibles</h2>
+      <div id="lista-productos" class="grid"></div>
+    </section>
+
+    <!-- FORMULARIO PARA AGREGAR NUEVO PRODUCTO -->
+    <section class="panel">
+      <h2>Agregar nuevo producto</h2>
+      <form id="form-agregar-producto">
+        <div class="campo">
+          <label for="nombre">Nombre</label>
+          <input type="text" id="nombre" required />
+        </div>
+        <div class="campo">
+          <label for="precio">Precio</label>
+          <input type="number" id="precio" min="1" required />
+        </div>
+        <div class="campo">
+          <label for="stock">Stock</label>
+          <input type="number" id="stock" min="0" required />
+        </div>
+        <button type="submit">Agregar producto</button>
+        <p id="mensaje-form" class="mensaje"></p>
+      </form>
+    </section>
+
+    <!-- CARRITO -->
+    <section class="panel">
+      <h2>Carrito</h2>
+      <div id="lista-carrito"></div>
+      <p id="total-carrito">Total: $0</p>
+      <button id="btn-vaciar">Vaciar carrito</button>
+    </section>
+  </main>
+
+  <footer>
+    <p>Entregable 2 – Simulador JS con DOM, Eventos y LocalStorage</p>
+  </footer>
+
+  <!-- Archivo JS -->
+  <script src="js/app.js"></script>
+</body>
+</html>
